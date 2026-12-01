@@ -153,15 +153,6 @@ const MANUAL_REVIEW_URLS = [
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
-  const productNames = [
-    { prefix: 'balmorex-pro-', title: 'Balmorex Pro' },
-    { prefix: 'pronail-complex-', title: 'ProNail Complex' },
-    { prefix: 'lymph-flow-', title: 'Lymph Flow' },
-    { prefix: 'leanbiome-', title: 'LeanBiome' },
-    { prefix: 'breathe-lung-drops-', title: 'Breathe Lung Drops' },
-    { prefix: 'synevra-ultralift-', title: 'Synevra UltraLift' }
-  ];
-
   function parseColabUrl(rawUrl) {
     try {
       const url = new URL(rawUrl.trim());
