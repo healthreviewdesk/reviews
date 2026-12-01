@@ -106,12 +106,43 @@
    * No GitHub API scanning or automatic repository discovery is used.
    */
   const MANUAL_REVIEW_URLS = [
-    'https://colab.research.google.com/github/honestproreview/reviews/blob/main/balmorex-pro-reviews-2026-i-investigated-the-joint-muscle-recovery-formula-and-its-pain-relief-claims.ipynb',
-    'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/pronail-complex-reviews-2026-i-investigated-the-nail-fungus-spray-ingredients-complaints-and-antifungal-claims.ipynb',
-    'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/lymph-flow-reviews-i-examined-whether-these-botanical-drops-really-work-for-lymphatic-drainage-and-heavy-legs-in-2026.ipynb',
-    'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/leanbiome-reviews-2026-i-investigated-the-gut-bacteria-formula-behind-this-weight-loss-supplement.ipynb',
-    'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/breathe-lung-drops-reviews-2026-i-investigated-the-ingredients-lung-cleanser-claims-mucus-relief-and-complaints.ipynb',
-    'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/synevra-ultralift-peptide-serum-reviews-2026-i-examined-the-formula-syn-ake-ingredients-and-claims-for-wrinkle-reduction.ipynb'
+const urls = [
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/audifort-review-2026-i-investigated-the-hearing-drops-ingredients-tinnitus-claims-and-customer-complaints.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/biodynamix-joint-genesis-review-does-this-joint-support-supplement-really-work-in-2026.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/femicore-2026-review-my-investigation-of-the-ingredients-supplement-facts-safety-warnings-and-complaints.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/gluco6-reviews-complaints-exposed-what-buyers-should-know-about-ingredients-benefits-and-blood-sugar-claims-2026.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/ikaria-juice-reviews-2026-i-investigated-the-lean-belly-supplement-ingredients-and-weight-loss-claims.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/kerassentials-reviews-2026-toenail-fungus-serum-ingredients-benefits-and-complaints-explained.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/nitric-boost-ultra-review-2026-i-investigated-the-purple-powder-ingredients-and-blood-flow-claims.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/phytomem-one-reviews-i-investigated-whether-this-2026-brain-support-supplement-is-legit.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/prodentim-review-2026-i-investigated-the-chewable-tablets-ingredients-and-complaints.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/prostavive-review-2026-i-investigated-the-ingredients-powder-formula-side-effects-and-customer-complaints.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/visiflora-reviews-and-complaints-2026-is-this-eye-supplement-safe-and-legit.ipynb',
+  'https://colab.research.google.com/github/getbestsupplementreview/reviews/blob/main/yu-sleep-review-2026-i-investigated-the-drops-ingredients-side-effects-and-customer-complaints.ipynb',
+
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/breathe-lung-drops-reviews-2026-i-investigated-the-ingredients-lung-cleanser-claims-mucus-relief-and-complaints.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/jointvive-2026-review-i-looked-into-how-the-joint-supplement-works-its-ingredients-side-effects-and-buyer-complaints.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/leanbiome-reviews-2026-i-investigated-the-gut-bacteria-formula-behind-this-weight-loss-supplement.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/lymph-flow-reviews-i-examined-whether-these-botanical-drops-really-work-for-lymphatic-drainage-and-heavy-legs-in-2026.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/moringa-magic-review-2026-i-investigated-the-leaf-powder-capsules-and-their-health-claims.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/pronail-complex-reviews-2026-i-investigated-the-nail-fungus-spray-ingredients-complaints-and-antifungal-claims.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/red-boost-review-2026-i-investigated-the-powder-formula-blood-flow-support-claims-and-testosterone-evidence.ipynb',
+  'https://colab.research.google.com/github/healthreviewdesk/reviews/blob/main/synevra-ultralift-peptide-serum-reviews-2026-i-examined-the-formula-syn-ake-ingredients-and-claims-for-wrinkle-reduction.ipynb',
+
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/advanced-amino-formula-reviews-complaints-2026-i-uncovered-a-missing-amino-acid-and-investigated-the-truth-behind-its-muscle-building-claims.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/balmorex-pro-reviews-2026-i-investigated-the-joint-muscle-recovery-formula-and-its-pain-relief-claims.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/cardio-slim-tea-reviews-2026-my-investigation-into-blood-pressure-claims-ingredients-and-complaints.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/finessa-reviews-and-complaints-2026-what-i-found-behind-the-digestive-supplement-claims.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/igenics-reviews-2026-i-investigated-the-eye-supplement-ingredients-areds2-claims-and-customer-complaints.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/java-burn-2-0-review-2026-my-investigation-into-the-drops-formula-and-weight-loss-results.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/liv-pure-review-2026-i-investigated-the-liver-supplement-ingredients-and-belly-fat-claims.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/metabo-drops-review-2026-is-this-coffee-additive-really-an-ignite-metabolism-booster.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/primebiome-review-2026-my-investigation-into-gut-health-benefits-skin-claims-ingredients-and-complaints.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/protoflow-for-prostate-health-my-2026-review-of-bph-claims-benefits-and-side-effects.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/provadent-review-2026-my-investigation-into-oral-probiotics-gum-support-ingredients-and-complaints.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/spartamax-gummies-review-2026-what-i-found-about-daily-use-ingredients-and-male-vitality.ipynb',
+  'https://colab.research.google.com/github/honestproreview/reviews/blob/main/sugar-defender-review-2026-my-investigation-into-blood-sugar-drops-ingredients-benefits-and-complaints.ipynb'
+];
   ];
 
   const list = document.getElementById('review-list');
